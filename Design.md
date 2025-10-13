@@ -20,7 +20,7 @@ This will enable students take notes more efficiently while listening to lecture
 - [ ] <Action 2> Start working on project
 - [ ] <Action 3> Review project everyweek and add any suggestions>
 
-_Source: [repo version at this commit](<(https://github.com/tharanyj1-a11y/Group-4-Note-taking-app/blob/43cf67d8f5b46e5734eb4f45fad053f9ced2e717/docs/design/user-stories.md)>)_ 
+_Source: [repo version at this commit](<(https://github.com/tharanyj1-a11y/Group-4-Note-taking-app/blob/43cf67d8f5b46e5734eb4f45fad053f9ced2e717/docs/design/user-stories.md))_ 
 
 ## Architecture & Components
 ## Context
