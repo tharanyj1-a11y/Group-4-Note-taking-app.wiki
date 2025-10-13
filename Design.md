@@ -1,7 +1,7 @@
 # Design
 ## User Stories & Acceptance
 ## Context
-<Create a Note-taking App that helps university students be able to take notes that are clear to read and organised by date. 
+Create a Note-taking App that helps university students be able to take notes that are clear to read and organised by date. 
 This will enable students take notes more efficiently while listening to lectures and be able to go over notes without being confused. 
 
 ## Content
