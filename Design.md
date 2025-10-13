@@ -73,7 +73,7 @@ It helps the team identify what could go wrong and what boundaries or restrictio
 - **Knowledge constraint:** Each team member has a different level of experience in coding and GitHub.  
 - **Design constraint:** The final design must follow the instructor’s guidelines and class requirements.
 
-_Source: [repo version at this commit](<(https://github.com/tharanyj1-a11y/Group-4-Note-taking-app/blob/43cf67d8f5b46e5734eb4f45fad053f9ced2e717/docs/design/Risks-constraints.md)>)_ 
+_Source: [repo version at this commit](<https://github.com/tharanyj1-a11y/Group-4-Note-taking-app/blob/43cf67d8f5b46e5734eb4f45fad053f9ced2e717/docs/design/Risks-constraints.md>)_ 
 
 [Architecture.md](https://github.com/user-attachments/files/22782202/Architecture.md)
 [Data-content.md.md](https://github.com/user-attachments/files/22782203/Data-content.md.md)
