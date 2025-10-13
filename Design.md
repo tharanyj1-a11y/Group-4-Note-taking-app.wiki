@@ -39,7 +39,7 @@ _Source: [repo version at this commit](<(https://github.com/tharanyj1-a11y/Group
 - [ ] <Create an algorithm for the summarizing feature> (Yasin, Oct 24)
 
 
-_Source: [repo version at this commit](<(https://github.com/tharanyj1-a11y/Group-4-Note-taking-app/blob/43cf67d8f5b46e5734eb4f45fad053f9ced2e717/docs/design/Architecture.md)>)_ 
+_Source: [repo version at this commit](<https://github.com/tharanyj1-a11y/Group-4-Note-taking-app/blob/43cf67d8f5b46e5734eb4f45fad053f9ced2e717/docs/design/Architecture.md>)_ 
 
 ## Data & Content
 ## Context
