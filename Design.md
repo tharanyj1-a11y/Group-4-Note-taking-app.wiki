@@ -52,7 +52,7 @@ _Source: [repo version at this commit](<https://github.com/tharanyj1-a11y/Group-
 - [ ] <Designing the program first and then implementing core features like searching, editing, or deleting the file where the notes are saved> (owner, due date)
 - [ ] <Adding advamced features if time allows and then reviewing the app by making sure there are no errors> (owner, due date)
 
-_Source: [repo version at this commit](<(https://github.com/tharanyj1-a11y/Group-4-Note-taking-app/blob/43cf67d8f5b46e5734eb4f45fad053f9ced2e717/docs/design/Data-content.md.md)>)_ 
+_Source: [repo version at this commit](<https://github.com/tharanyj1-a11y/Group-4-Note-taking-app/blob/43cf67d8f5b46e5734eb4f45fad053f9ced2e717/docs/design/Data-content.md.md>)_ 
 
 ## Risks & Constraints
 ## Context
