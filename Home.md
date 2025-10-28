@@ -7,4 +7,5 @@
 [Risks-constraints.md](https://github.com/user-attachments/files/22888609/Risks-constraints.md)
 
 ## Proposal
-- Placeholder (Week 6) 
+- [Design Proposal.pdf](https://github.com/user-attachments/files/23197917/Design.Proposal.pdf)
+ 
